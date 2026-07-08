@@ -26,6 +26,9 @@ The takeaway is not the final number but the trajectory: a model that scores 99%
 
 Python, TensorFlow / Keras, Pillow, pandas, NumPy.
 
+## Dataset link 
+https://drive.google.com/uc?export=download&id=1sj62C-9WKD09-8iYSeEvXmAGQoY2oFFQ
+
 ## Notes
 
 - Data augmentation (random flip, rotation, zoom) is applied only during training.
